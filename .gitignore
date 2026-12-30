@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+backend/.env
+backend/study_arena.db
+frontend/node_modules/
+.venv/
+.DS_Store
